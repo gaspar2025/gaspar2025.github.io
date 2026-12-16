@@ -1,0 +1,273 @@
+
+/* =====================================
+   LAB 9 - CUSTOM CSS
+   Gaspar Ginga - Personal CV
+   ===================================== */
+
+
+/* TASK 2 - TYPOGRAPHY */
+
+/* Change website font */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Customize all headings */
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #174a70;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+/* Individual heading sizes */
+h1 {
+    font-size: 38px;
+}
+
+h2 {
+    font-size: 30px;
+}
+
+h3 {
+    font-size: 24px;
+}
+
+/* Customize paragraphs */
+p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #444444;
+}
+
+
+/* TASK 3 - BUTTONS AND LINKS */
+
+/* Buttons */
+button,
+.btn {
+    background-color: #176b9b;
+    color: white;
+    border: 2px solid #176b9b;
+    border-radius: 8px;
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+}
+
+/* Button hover */
+button:hover,
+.btn:hover {
+    background-color: #104568;
+    border-color: #104568;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Button active */
+button:active,
+.btn:active {
+    transform: scale(0.96);
+}
+
+/* Links */
+a {
+    color: #176b9b;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #e67e22;
+    text-decoration: underline;
+}
+
+a:active {
+    color: #104568;
+}
+
+
+/* TASK 4 - SPACING AND CONTENT BLOCKS */
+
+/* About section */
+#about {
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+#about .content {
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Resume section */
+#resume {
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+#resume .resume-item {
+    margin-bottom: 25px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Portfolio section */
+#portfolio {
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+#portfolio .portfolio-item {
+    margin-bottom: 25px;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+
+/* TASK 5 - TWO ADDITIONAL COMPONENTS */
+
+/* Component 1: Navigation menu */
+.navmenu a {
+    padding: 10px 15px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.navmenu a:hover {
+    background-color: #176b9b;
+    color: white;
+}
+
+.navmenu a.active {
+    background-color: #176b9b;
+    color: white;
+}
+
+/* Component 2: Back to top button */
+.back-to-top {
+    background-color: #176b9b;
+    border-radius: 50%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.back-to-top:hover {
+    background-color: #e67e22;
+    transform: translateY(-4px);
+}
+
+
+/* GENERAL IMPROVEMENTS */
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Keep content readable */
+body {
+    color: #333333;
+}
+
+
+/* =====================================
+   COMPLEMENTARY TASK - LISTS
+   ===================================== */
+
+/* Unordered list */
+.services ul {
+    list-style: none;
+    padding-left: 20px;
+}
+
+.services ul > li {
+    position: relative;
+    margin-bottom: 8px;
+}
+
+.services ul > li::before {
+    content: "➤";
+    color: #176b9b;
+    position: absolute;
+    left: -20px;
+}
+
+/* Ordered list */
+.services ol {
+    counter-reset: service-counter;
+    list-style: none;
+    padding-left: 0;
+}
+
+.services ol > li {
+    counter-increment: service-counter;
+    margin-bottom: 10px;
+}
+
+.services ol > li::before {
+    content: counter(service-counter) ".";
+    color: #176b9b;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+/* Nested lists */
+.services ul ul,
+.services ol ol,
+.services ul ol,
+.services ol ul {
+    margin-top: 8px;
+    margin-left: 20px;
+    padding: 10px 15px;
+    background-color: #f0f5f9;
+    border-left: 3px solid #176b9b;
+    border-radius: 6px;
+}
+
+/* =====================================
+   COMPLEMENTARY TASK - TABLE
+   ===================================== */
+
+.table-responsive {
+    margin-top: 20px;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+/* Table header */
+.table thead th {
+    background-color: #0563bb !important;
+    color: #ffffff !important;
+    padding: 14px;
+    text-align: center;
+    border: 1px solid #dddddd;
+}
+
+/* Table cells */
+.table tbody td {
+    padding: 12px;
+    text-align: center;
+    vertical-align: middle;
+    border: 1px solid #dddddd;
+}
+
+/* Zebra effect */
+.table tbody tr:nth-child(even) {
+    background-color: #eaf3fb;
+}
+
+/* Hover effect */
+.table tbody tr:hover {
+    background-color: #d5e9f8;
+}
